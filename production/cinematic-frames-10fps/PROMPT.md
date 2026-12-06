@@ -68,3 +68,13 @@ The final image should feel artistically directed, emotionally expressive, cinem
 ## Output
 
 One fully rendered frame, preserving the original aspect ratio and composition, with the new painterly cinematic animation aesthetic.
+
+## Logo handling
+
+Do not invent, redraw, or ask the image generator to create a logo. When a frame contains the LITENERGY mark on the canopy or the final brand card, composite the repository assets in post:
+
+- `production/reference-frames/litenergy-logo-flame.png`
+- `production/reference-frames/litenergy-wordmark.png`
+- `production/reference-frames/litenergy-logo-repo-white.png`
+
+Replace the source CapCut outro with the repository LITENERGY brand card.
