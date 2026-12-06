@@ -13,3 +13,5 @@
 ## Deliverable
 
 Мастер-план V3.0, сценарная разбивка, визуальные правила, реестр файлов и AI pipeline описаны в `production/`. Черновой 75-секундный silent animatic (не финальная анимация и без сведённого звука) находится в `production/animatic/LITENERGY_v3_silent-animatic.mp4`; список монтажных кадров и аудиоблокеров — рядом в `EDIT-NOTES.md`. Финальный ролик и утверждённые character sheets пока отсутствуют.
+
+Черновой ролик `copy_221D29EC-…mov` (19,40 с) нарезан на кадры с частотой 10 fps (194 кадра, 720×1280) для самостоятельной сборки анимации — [`production/draft-frames-10fps/`](production/draft-frames-10fps/) (описание и таймкоды — в его `README.md` и `TIMECODE-MAP.md`).
